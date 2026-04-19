@@ -8,7 +8,7 @@
         <relativePath /> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.task.api</groupId>
-    <artifactId>task-api</artifactId>
+    <artifactId>task-management-api</artifactId>
     <version>0.1</version>
     <name>task-api</name>
     <description>Task Management API</description>
